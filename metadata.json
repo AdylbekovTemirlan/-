@@ -1,0 +1,6 @@
+{
+  "name": "Основа — Генератор бизнес-идей",
+  "description": "Интеллектуальное рабочее пространство для генерации, проработки Lean Canvas, расчёта юнит-экономики и стресс-теста бизнес-идей.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
